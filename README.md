@@ -33,8 +33,6 @@
 | `Android TV / 盒子` | [YUMILO-TV Releases](https://github.com/LLL198/YUMILO-TV/releases/latest) | Android 7.0+（含 `arm64-v8a` 与 `armeabi-v7a`），独立电视版遥控器界面，支持手机扫码配置 |
 | `Windows 电脑` | [YUMILO-WINDOWS Releases](https://github.com/LLL198/YUMILO-WINDOWS/releases/latest) | Windows 10 / 11（64 位），下载便携压缩包完整解压后运行 `Yumilo.exe` |
 
-> **版本升级要求**：自 `1.1.1` 起调整产品架构并升级《用户协议》，**`1.1` 以下的旧版本（`1.0.x` / `0.0.x`）已停止支持，必须更新至 `1.1.1` 或更高版本后方可继续使用**（覆盖安装或程序内在线更新不会清除已有媒体库账号与播放记录）。
-
 ## 使用说明
 
 1. 下载并打开对应设备的 Yumilo 客户端
